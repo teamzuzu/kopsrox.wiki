@@ -1,0 +1,1 @@
+TLS https://min.io/docs/minio/linux/operations/network-encryption.html
